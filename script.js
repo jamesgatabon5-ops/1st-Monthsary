@@ -19,7 +19,7 @@ const envelopeReveal = document.getElementById('envelope-reveal');
 const bgm = document.getElementById('bgm');
 
 const MUSIC_TARGET_VOLUME = 0.40;
-const MUSIC_FADE_MS = 7500;
+const MUSIC_FADE_MS = 5500;
 
 function fadeInMusic() {
   bgm.volume = 0;
